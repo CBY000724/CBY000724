@@ -1,5 +1,3 @@
-# 안녕하세요, 최병연입니다
-
 Java와 Spring Boot를 중심으로 웹 백엔드를 공부하고 있습니다. Django로 계정 정보 관리 웹앱을 만들며 화면과 데이터베이스를 연결했고, 이후 Spring Boot로 물품 대여 서비스를, Node.js로 행사 홍보 SNS를 개발했습니다.
 
 [대표 프로젝트](#대표-프로젝트) · [개발 실습 모음](https://github.com/CBY000724/coding-practice)
