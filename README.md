@@ -50,7 +50,7 @@ Java · Spring Boot 백엔드 개발
 - **확인 자료** · 테이블 정의 SQL, 예시 데이터 SQL, 실행 영상
 - **사용 기술** · Python, Django, MySQL, HTML, CSS
 
-[프로젝트 코드와 실행 영상](https://github.com/CBY000724/account-management-project)
+[프로젝트 코드](https://github.com/CBY000724/account-management-project)
 
 ## 사용 기술과 학습 범위
 
