@@ -1,47 +1,68 @@
-Java와 Spring Boot를 중심으로 웹 백엔드를 공부하고 있습니다. Django로 계정 정보 관리 웹앱을 만들며 화면과 데이터베이스를 연결했고, 이후 Spring Boot로 물품 대여 서비스를, Node.js로 행사 홍보 SNS를 개발했습니다.
+# 최병연 | Java · Spring Boot 백엔드 개발
+
+화면에서 보낸 요청이 서버에서 어떻게 처리되고 DB에 저장되는지 확인하며 개발합니다.  
+교육과정의 팀 프로젝트에서 팀장을 맡아 **회원 기능 개발, GitHub 코드 병합, 기능 연결 확인**을 함께 담당했습니다.
 
 [대표 프로젝트](#대표-프로젝트) · [개발 실습 모음](https://github.com/CBY000724/coding-practice)
 
 ## 대표 프로젝트
 
-### 동네 빌림 · 물품 공유·대여 플랫폼
+### 01. 동네 빌림 | 물품 공유·대여 서비스
 
-이웃끼리 물품을 등록하고 대여를 신청할 수 있는 웹 서비스입니다. 물품 등록부터 대여 신청과 관리, 이용 후기까지 이어지는 흐름을 구현했습니다.
+필요한 물품을 일정 기간 빌리고, 사용 빈도가 낮은 물품을 공유하는 웹 서비스입니다.  
+팀 전체가 회원 관리, 물품 등록·검색, 대여 신청·관리, 후기·찜·결제 기능을 나누어 구현했습니다.
 
-- **주요 기능** · 회원 관리, 물품 등록·조회, 대여 신청·관리, 후기 조회
-- **코드 구조** · 회원·물품·대여·리뷰 기능별로 패키지를 나누고, Controller에서 요청을 받아 Service와 Repository로 연결합니다.
-- **사용 기술** · Java, Spring Boot, Spring Data JPA, Spring Security, Thymeleaf, H2
+**담당 업무**  
+팀장으로 회원가입·로그인·로그아웃, 회원정보·비밀번호·프로필 관리, 관리자 회원 관리와 GitHub 병합을 담당했습니다.
 
-[프로젝트 코드 보기](https://github.com/CBY000724/share-platform/tree/develop/project)
+| 구현한 내용 | 고려한 점과 처리 방법 |
+| --- | --- |
+| 아이디 중복 저장 방지 | 화면의 중복 확인 이후에도 같은 아이디로 가입할 수 있으므로, 가입 요청에서 다시 검사하고 DB의 UNIQUE 제약으로 중복 저장을 차단했습니다. 저장 오류는 가입 화면에 안내했습니다. |
+| 비밀번호 재확인 | 비밀번호 변경 전 현재 비밀번호를 확인하고, 확인 기록에 5분의 유효 시간을 적용했습니다. 시간이 지나면 다시 확인하도록 처리했습니다. |
+| 주소 검색과 입력 검사 | 카카오 주소 검색으로 우편번호·도로명주소를 자동 입력했습니다. 시연 대상 지역인 부평동 주소인지 화면과 서버에서 각각 검사했습니다. |
+| 팀 코드 통합 | 기능별 브랜치의 변경 사항을 develop에 먼저 병합하고, 연결되는 화면과 기능을 확인했습니다. |
+| AWS 배포 | EC2의 Ubuntu 환경에서 Docker 이미지를 빌드하고 컨테이너를 실행했습니다. 포트 연결과 보안 그룹을 설정하고 로그·HTTP 응답으로 실행 상태를 확인했습니다. |
 
-### 동네소식 · 동네 행사 SNS
+**사용 기술** · Java, Spring Boot, Spring Security, Spring Data JPA, Thymeleaf, H2  
+**배포 경험** · AWS EC2, Ubuntu, Docker, Render
 
-동네 행사, 캠퍼스 축제, 팝업 소식을 검색하고 직접 홍보할 수 있는 모바일 웹 서비스입니다.
+[프로젝트 코드](https://github.com/CBY000724/share-platform/tree/develop/project) · [회원 기능 코드](https://github.com/CBY000724/share-platform/tree/develop/project/src/main/java/com/example/project/member) · [Render 시연 사이트](https://share-platform-q2z0.onrender.com)
 
-- **주요 기능** · 행사 검색·분류, 상세 조회, 회원가입·로그인, 행사 등록·수정·삭제, 좋아요·댓글
-- **구현 포인트** · 로그인 시 JWT 쿠키를 발급하고, 행사 수정·삭제는 작성자만 할 수 있도록 구성했습니다. 행사와 좋아요·댓글의 관계를 SQLite에 정의했습니다.
-- **사용 기술** · Node.js, Express, SQLite, EJS
+### 02. 동네소식 | 동네 행사 SNS
 
-[프로젝트 코드와 실행 방법 보기](https://github.com/CBY000724/town_event_project3)
+동네 행사·캠퍼스 축제·팝업 소식을 검색하고 홍보하는 웹 서비스입니다.  
+팀 전체가 행사 등록·검색·상세 조회와 좋아요·댓글을 구현했습니다.
 
-### 계정 정보 관리 · 첫 번째 프로젝트
+- **담당 업무** · 팀장, GitHub 관리, 회원가입·로그인·로그아웃, Render 배포
+- **비밀번호 관리** · bcrypt로 비밀번호를 해시한 뒤 저장하고, 로그인할 때 입력값과 비교했습니다.
+- **로그인 처리** · 로그인 성공 시 JWT를 쿠키로 발급해 이후 요청에서 로그인 여부를 확인했습니다.
+- **사용 기술** · Node.js, Express, SQLite, EJS, bcrypt, JWT
 
-서비스별 사용자 이름, 이메일, 메모를 한곳에서 관리하는 웹 애플리케이션입니다.
+[프로젝트 코드와 실행 방법](https://github.com/CBY000724/town_event_project3)
 
-- **주요 기능** · 계정 정보 등록, 목록·상세 조회, 수정·삭제
-- **구현 포인트** · Django 뷰에서 파라미터를 전달해 MySQL 쿼리를 실행하고, 조회 결과를 템플릿에 표시했습니다. 저장소에 테이블 정의 SQL, 예시 데이터, 시연 영상을 함께 올렸습니다.
+### 03. 계정 정보 관리 | Django 웹 애플리케이션
+
+서비스별 사용자 이름·이메일·메모를 등록하고 조회·수정·삭제하는 프로젝트입니다.  
+화면 입력부터 SQL 실행, 조회 결과 표시까지 이어지는 기본 흐름을 구현했습니다.
+
+- **데이터 처리** · Django 뷰에서 MySQL에 SQL을 실행하고, 사용자 입력은 쿼리 매개변수로 전달했습니다.
+- **요청 처리** · 등록·수정·삭제는 POST 요청으로 처리한 뒤 목록으로 이동하도록 구성했습니다.
+- **확인 자료** · 테이블 정의 SQL, 예시 데이터 SQL, 실행 영상
 - **사용 기술** · Python, Django, MySQL, HTML, CSS
 
-[프로젝트 코드와 시연 자료 보기](https://github.com/CBY000724/account-management-project)
+[프로젝트 코드와 실행 영상](https://github.com/CBY000724/account-management-project)
 
-## 개발 실습
+## 사용 기술과 학습 범위
 
-| 분야 | 실습 내용 |
+| 구분 | 프로젝트에서 사용한 내용 |
 | --- | --- |
-| [Java](https://github.com/CBY000724/coding-practice/tree/java) | 제어문, 배열, 상속·인터페이스, 예외 처리, 컬렉션 |
-| [Spring](https://github.com/CBY000724/coding-practice/tree/spring/spring-projects) | 고객·주문 JPA CRUD, REST 댓글 게시판, QueryDSL, Thymeleaf |
-| [MySQL](https://github.com/CBY000724/coding-practice/tree/mysql/mysql) | 조회 조건, 집계, 조인, 데이터 변경 |
-| [Python · Django](https://github.com/CBY000724/coding-practice/tree/python-django) | Python 기초, Django 라우팅과 템플릿 |
-| [Node.js](https://github.com/CBY000724/coding-practice/tree/nodejs/node) | Express 라우팅, CRUD, EJS, JWT 인증 |
-| [React](https://github.com/CBY000724/coding-practice/tree/react/react) | 상태와 이벤트, 라우팅, TanStack Query, Zustand |
-| [웹 기초](https://github.com/CBY000724/coding-practice/tree/web-basics) | HTML, CSS, JavaScript |
+| Java · Spring Boot | 회원 기능, 요청·응답 처리, Service 검증, JPA 저장·조회 |
+| 인증 · 접근 제어 | Spring Security 세션 로그인, BCrypt, Node.js JWT 쿠키 |
+| DB | H2·MySQL·SQLite, SQL CRUD, 테이블 관계, 중복 방지 제약 |
+| 화면 | Thymeleaf·EJS·Django Templates, HTML·CSS·JavaScript |
+| 협업 · 배포 | GitHub 브랜치·PR·병합, Render 배포, EC2에서 Docker 수동 배포 |
+
+React의 상태·이벤트·라우팅, TanStack Query, Zustand와 QueryDSL 등은 **교육 실습으로 학습한 내용**입니다.  
+프로젝트에 적용한 기술과 실습한 기술을 구분해 정리했습니다.
+
+[기술별 실습 코드와 세부 학습 내용 보기 →](https://github.com/CBY000724/coding-practice)
