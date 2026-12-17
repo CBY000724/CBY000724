@@ -12,6 +12,14 @@ Java · Spring Boot 백엔드 개발
 필요한 물품을 일정 기간 빌리고, 사용 빈도가 낮은 물품을 공유하는 웹 서비스입니다.  
 팀 전체가 회원 관리, 물품 등록·검색, 대여 신청·관리, 후기·찜·결제 기능을 나누어 구현했습니다.
 
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/projects/share-main.png" alt="동네 빌림 메인 화면: 물품 검색과 카테고리, 새로 등록된 물품" width="100%"></td>
+    <td width="50%"><img src="./assets/projects/share-mypage.png" alt="동네 빌림 마이페이지: 내가 등록한 물품과 관리 메뉴" width="100%"></td>
+  </tr>
+  <tr><td align="center">메인 · 물품 검색과 목록</td><td align="center">마이페이지 · 등록 물품 관리</td></tr>
+</table>
+
 **담당 업무**  
 팀장으로 회원가입·로그인·로그아웃, 회원정보·비밀번호·프로필 관리, 관리자 회원 관리와 GitHub 병합을 담당했습니다.
 
@@ -33,6 +41,14 @@ Java · Spring Boot 백엔드 개발
 동네 행사·캠퍼스 축제·팝업 소식을 검색하고 홍보하는 웹 서비스입니다.  
 팀 전체가 행사 등록·검색·상세 조회와 좋아요·댓글을 구현했습니다.
 
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/projects/event-list.png" alt="동네소식 행사 목록: 검색과 분류, 행사 일정" width="100%"></td>
+    <td width="50%"><img src="./assets/projects/event-detail.png" alt="동네소식 행사 상세: 행사 정보와 좋아요, 댓글" width="100%"></td>
+  </tr>
+  <tr><td align="center">행사 목록 · 검색과 분류</td><td align="center">행사 상세 · 정보와 좋아요·댓글</td></tr>
+</table>
+
 - **담당 업무** · 팀장, GitHub 관리, 회원가입·로그인·로그아웃, Render 배포
 - **비밀번호 관리** · bcrypt로 비밀번호를 해시한 뒤 저장하고, 로그인할 때 입력값과 비교했습니다.
 - **로그인 처리** · 로그인 성공 시 JWT를 쿠키로 발급해 이후 요청에서 로그인 여부를 확인했습니다.
@@ -44,6 +60,12 @@ Java · Spring Boot 백엔드 개발
 
 서비스별 사용자 이름·이메일·메모를 등록하고 조회·수정·삭제하는 프로젝트입니다.  
 화면 입력부터 SQL 실행, 조회 결과 표시까지 이어지는 기본 흐름을 구현했습니다.
+
+<p>
+  <img src="./assets/projects/account-list.png" alt="계정 정보 관리 목록: 예시 데이터 8건과 상세·수정·삭제 메뉴" width="100%">
+</p>
+
+계정 목록 · 등록 정보 확인과 상세·수정·삭제
 
 - **데이터 처리** · Django 뷰에서 MySQL에 SQL을 실행하고, 사용자 입력은 쿼리 매개변수로 전달했습니다.
 - **요청 처리** · 등록·수정·삭제는 POST 요청으로 처리한 뒤 목록으로 이동하도록 구성했습니다.
