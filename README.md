@@ -1,6 +1,6 @@
 Java · Spring Boot 백엔드 개발
 
-여러 팀 프로젝트에서 팀장을 맡아 역할 분담과 코드 통합을 이끌었으며, 회원가입·로그인·마이페이지 등 회원 기능을 구현했습니다. 기능 구현에 그치지 않고 중복 저장 방지와 접근 권한 등 예외 상황을 보완하고, AWS EC2와 Docker를 이용한 배포까지 진행했습니다.
+여러 팀 프로젝트에서 팀장을 맡아 역할 분담과 코드 통합을 이끌었으며, 회원가입·로그인·마이페이지 등 회원 기능을 구현했습니다. 기능 구현에 그치지 않고 중복 저장 방지와 접근 권한 등 예외 상황을 보완하고, AWS EC2에서 Docker를 이용한 수동 배포까지 진행했습니다.
 
 진행한 프로젝트와 기술별 실습 코드를 아래에 정리했습니다.
 
@@ -30,10 +30,12 @@ Java · Spring Boot 백엔드 개발
 | 비밀번호 재확인 | 비밀번호 변경 전 현재 비밀번호를 확인하고, 확인 기록에 5분의 유효 시간을 적용했습니다. 시간이 지나면 다시 확인하도록 처리했습니다. |
 | 주소 검색과 입력 검사 | 카카오 주소 검색으로 우편번호·도로명주소를 자동 입력했습니다. 시연 대상 지역인 부평동 주소인지 화면과 서버에서 각각 검사했습니다. |
 | 팀 코드 통합 | 기능별 브랜치의 변경 사항을 develop에 먼저 병합하고, 연결되는 화면과 기능을 확인했습니다. |
-| AWS 배포 | EC2의 Ubuntu 환경에서 Docker 이미지를 빌드하고 컨테이너를 실행했습니다. 포트 연결과 보안 그룹을 설정하고 로그·HTTP 응답으로 실행 상태를 확인했습니다. |
+| AWS EC2 수동 배포 | EC2의 Ubuntu 환경에서 Docker 이미지를 빌드하고 컨테이너를 실행했습니다. 포트 연결과 보안 그룹을 설정하고 로그·HTTP 응답으로 실행 상태를 확인했습니다. |
 
 **사용 기술** · Java, Spring Boot, Spring Security, Spring Data JPA, Thymeleaf, H2  
-**배포 경험** · AWS EC2, Ubuntu, Docker, Render
+**배포 경험** · Render 배포, AWS EC2 Ubuntu 환경에서 Docker 수동 배포
+
+시연은 H2 메모리 DB를 사용해 앱 재시작 시 변경 데이터가 초기화됩니다. 데이터 영구 보관·HTTPS·자동 복구·CI/CD 자동 배포는 향후 개선 과제입니다.
 
 [프로젝트 코드](https://github.com/CBY000724/share-platform/tree/develop/project) · [회원 기능 코드](https://github.com/CBY000724/share-platform/tree/develop/project/src/main/java/com/example/project/member) · [Render 시연 사이트](https://share-platform-q2z0.onrender.com)
 
