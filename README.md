@@ -48,7 +48,7 @@
 
 시연은 H2 메모리 DB를 사용해 앱 재시작 시 변경 데이터가 초기화됩니다. 데이터 영구 보관·HTTPS·자동 복구·CI/CD 자동 배포는 향후 개선 과제입니다.
 
-[프로젝트 코드](https://github.com/CBY000724/share-platform/tree/develop/project) · [회원 기능 코드](https://github.com/CBY000724/share-platform/tree/develop/project/src/main/java/com/example/project/member) · [Render 시연 사이트](https://share-platform-q2z0.onrender.com)
+[프로젝트 코드](https://github.com/CBY000724/share-platform/tree/develop/project) · [회원 기능 코드](https://github.com/CBY000724/share-platform/tree/develop/project/src/main/java/com/example/project/member) · [AWS EC2 시연 사이트](http://3.107.160.117:8082) · [Render 시연 사이트](https://share-platform-q2z0.onrender.com)
 
 ## 다른 프로젝트
 
