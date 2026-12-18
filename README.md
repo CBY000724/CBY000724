@@ -4,12 +4,6 @@
   <b>회원 기능 개발부터 팀 코드 통합, EC2 수동 배포까지 경험했습니다.</b>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Spring%20Security-4D8F2A?style=for-the-badge&amp;logo=springsecurity&amp;logoColor=white" alt="Spring Security">
-  <img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&amp;logo=hibernate&amp;logoColor=white" alt="JPA">
-</p>
 
 여러 팀 프로젝트에서 팀장을 맡아 역할 분담과 코드 통합을 이끌었으며, 회원가입·로그인·마이페이지 등 회원 기능을 구현했습니다. 기능 구현에 그치지 않고 중복 저장 방지와 접근 권한 등 예외 상황을 보완하고, AWS EC2에서 Docker를 이용한 수동 배포까지 진행했습니다.
 
