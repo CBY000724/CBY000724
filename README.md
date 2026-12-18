@@ -1,10 +1,27 @@
-Java · Spring Boot 백엔드 개발
+<h1 align="center">Java · Spring Boot Backend Developer</h1>
+
+<p align="center">
+  <b>회원 기능 개발부터 팀 코드 통합, EC2 수동 배포까지 경험했습니다.</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring%20Security-4D8F2A?style=for-the-badge&amp;logo=springsecurity&amp;logoColor=white" alt="Spring Security">
+  <img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&amp;logo=hibernate&amp;logoColor=white" alt="JPA">
+</p>
 
 여러 팀 프로젝트에서 팀장을 맡아 역할 분담과 코드 통합을 이끌었으며, 회원가입·로그인·마이페이지 등 회원 기능을 구현했습니다. 기능 구현에 그치지 않고 중복 저장 방지와 접근 권한 등 예외 상황을 보완하고, AWS EC2에서 Docker를 이용한 수동 배포까지 진행했습니다.
 
 진행한 프로젝트와 기술별 실습 코드를 아래에 정리했습니다.
 
-[대표 프로젝트](#대표-프로젝트) · [개발 실습 모음](https://github.com/CBY000724/coding-practice)
+<p align="center">
+  <a href="#대표-프로젝트"><img src="https://img.shields.io/badge/Projects-245BFF?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Projects"></a>
+  <a href="https://github.com/CBY000724/coding-practice"><img src="https://img.shields.io/badge/Practice-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Practice"></a>
+  <a href="https://app.notion.com/p/432e8286712581369567f42b06e31efe"><img src="https://img.shields.io/badge/Study%20Notes-212121?style=for-the-badge&amp;logo=notion&amp;logoColor=white" alt="Study Notes"></a>
+</p>
+
+---
 
 ## 대표 프로젝트
 
@@ -78,6 +95,43 @@ Java · Spring Boot 백엔드 개발
 [프로젝트 코드](https://github.com/CBY000724/account-management-project)
 
 ## 사용 기술과 학습 범위
+
+### Backend
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring%20Security-4D8F2A?style=for-the-badge&amp;logo=springsecurity&amp;logoColor=white" alt="Spring Security">
+  <img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&amp;logo=hibernate&amp;logoColor=white" alt="JPA">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-333333?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django">
+</p>
+
+### Database & View
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/H2-20518E?style=for-the-badge" alt="H2">
+  <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&amp;logo=thymeleaf&amp;logoColor=white" alt="Thymeleaf">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+</p>
+
+### Deployment & Collaboration
+
+<p>
+  <img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge" alt="AWS EC2">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=white" alt="Ubuntu">
+  <img src="https://img.shields.io/badge/Render-222222?style=for-the-badge&amp;logo=render&amp;logoColor=white" alt="Render">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+</p>
+
 
 | 구분 | 프로젝트에서 사용한 내용 |
 | --- | --- |
