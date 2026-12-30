@@ -47,38 +47,34 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/CBY000724/share-platform#readme"><img src="./assets/projects/share-cover.svg" alt="동네빌림 대표 이미지" width="100%"></a>
-<h3><a href="https://github.com/CBY000724/share-platform#readme">동네빌림</a></h3>
-<p>지역 기반 물품 공유·대여 서비스</p>
-<p>2026.10.28 ~ 12.11 · 4인 팀장</p>
-<p><b>Java · Spring Boot · JPA · H2</b></p>
-<a href="https://github.com/CBY000724/share-platform#readme">README</a> · <a href="https://share-platform-q2z0.onrender.com">Demo</a>
+  <a href="https://github.com/CBY000724/share-platform#readme"><img src="./assets/projects/share-cover.svg" alt="동네빌림 대표 이미지" width="100%"></a>
+  <p><b><a href="https://github.com/CBY000724/share-platform#readme">동네빌림</a></b> &nbsp; <img src="https://img.shields.io/badge/%ED%8C%80%EC%9E%A5-386FA4?style=flat" alt="팀장"></p>
+  <p>지역 기반 물품 공유·대여 서비스<br><sub>2026.10.28 ~ 12.11 · 4인</sub></p>
+  <p><img src="https://img.shields.io/badge/Java-B66B14?style=flat&amp;logo=openjdk&amp;logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring%20Boot-548B35?style=flat&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/JPA-59666C?style=flat" alt="JPA"> <img src="https://img.shields.io/badge/H2-20518E?style=flat" alt="H2"></p>
+  <p><a href="https://github.com/CBY000724/share-platform#readme"><img src="https://img.shields.io/badge/README-30343B?style=flat&amp;logo=github&amp;logoColor=white" alt="README"></a> &nbsp; <a href="https://share-platform-q2z0.onrender.com"><img src="https://img.shields.io/badge/Demo-267A74?style=flat" alt="Demo"></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/CBY000724/town_event_project3#readme"><img src="./assets/projects/town-cover.svg" alt="동네소식 대표 이미지" width="100%"></a>
-<h3><a href="https://github.com/CBY000724/town_event_project3#readme">동네소식</a></h3>
-<p>지역 행사·팝업 홍보 SNS</p>
-<p>2026.11.16 ~ 11.27 · 4인 팀장</p>
-<p><b>Node.js · Express · SQLite · JWT</b></p>
-<a href="https://github.com/CBY000724/town_event_project3#readme">README</a> · <a href="https://town-event-project3.onrender.com">Demo</a>
+  <a href="https://github.com/CBY000724/town_event_project3#readme"><img src="./assets/projects/town-cover.svg" alt="동네소식 대표 이미지" width="100%"></a>
+  <p><b><a href="https://github.com/CBY000724/town_event_project3#readme">동네소식</a></b> &nbsp; <img src="https://img.shields.io/badge/%ED%8C%80%EC%9E%A5-386FA4?style=flat" alt="팀장"></p>
+  <p>지역 행사·팝업 홍보 SNS<br><sub>2026.11.16 ~ 11.27 · 4인</sub></p>
+  <p><img src="https://img.shields.io/badge/Node.js-39823E?style=flat&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express-404040?style=flat&amp;logo=express&amp;logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/SQLite-17536C?style=flat&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/JWT-59666C?style=flat" alt="JWT"></p>
+  <p><a href="https://github.com/CBY000724/town_event_project3#readme"><img src="https://img.shields.io/badge/README-30343B?style=flat&amp;logo=github&amp;logoColor=white" alt="README"></a> &nbsp; <a href="https://town-event-project3.onrender.com"><img src="https://img.shields.io/badge/Demo-267A74?style=flat" alt="Demo"></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/CBY000724/account-management-project#readme"><img src="./assets/projects/account-cover.svg" alt="계정 정보 관리 대표 이미지" width="100%"></a>
-<h3><a href="https://github.com/CBY000724/account-management-project#readme">계정 정보 관리</a></h3>
-<p>웹 기반 계정 정보 CRUD</p>
-<p>2026.09.21 ~ 09.23 · 개인 프로젝트</p>
-<p><b>Python · Django · MySQL</b></p>
-<a href="https://github.com/CBY000724/account-management-project#readme">README</a> · <a href="https://github.com/CBY000724/account-management-project#실행-영상">Demo</a>
+  <a href="https://github.com/CBY000724/account-management-project#readme"><img src="./assets/projects/account-cover.svg" alt="계정 정보 관리 대표 이미지" width="100%"></a>
+  <p><b><a href="https://github.com/CBY000724/account-management-project#readme">계정 정보 관리</a></b> &nbsp; <img src="https://img.shields.io/badge/%EA%B0%9C%EC%9D%B8%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-626C7A?style=flat" alt="개인 프로젝트"></p>
+  <p>웹 기반 계정 정보 CRUD<br><sub>2026.09.21 ~ 09.23 · 1인</sub></p>
+  <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Django-16513B?style=flat&amp;logo=django&amp;logoColor=white" alt="Django"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&amp;logo=mysql&amp;logoColor=white" alt="MySQL"></p>
+  <p><a href="https://github.com/CBY000724/account-management-project#readme"><img src="https://img.shields.io/badge/README-30343B?style=flat&amp;logo=github&amp;logoColor=white" alt="README"></a> &nbsp; <a href="https://github.com/CBY000724/account-management-project#실행-영상"><img src="https://img.shields.io/badge/%EC%8B%A4%ED%96%89%20%EC%98%81%EC%83%81-267A74?style=flat" alt="실행 영상"></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/CBY000724/coding-practice#readme"><img src="./assets/projects/practice-cover.svg" alt="개발 실습 대표 이미지" width="100%"></a>
-<h3><a href="https://github.com/CBY000724/coding-practice#readme">Coding Practice</a></h3>
-<p>기술별 개발 실습 및 학습 기록</p>
-<p>2026.07.27 ~ 현재 · 개인 학습</p>
-<p><b>Java · Spring · React · Python · SQL · Docker</b></p>
-<a href="https://github.com/CBY000724/coding-practice#readme">실습 코드</a> · <a href="https://app.notion.com/p/42ae828671258084be93cca797f16783">Study Log</a>
+  <a href="https://github.com/CBY000724/coding-practice#readme"><img src="./assets/projects/practice-cover.svg" alt="개발 실습 대표 이미지" width="100%"></a>
+  <p><b><a href="https://github.com/CBY000724/coding-practice#readme">Coding Practice</a></b> &nbsp; <img src="https://img.shields.io/badge/%EA%B0%9C%EC%9D%B8%20%ED%95%99%EC%8A%B5-626C7A?style=flat" alt="개인 학습"></p>
+  <p>기술별 개발 실습 및 학습 기록<br><sub>2026.07.27 ~ 현재</sub></p>
+  <p><img src="https://img.shields.io/badge/Java-626C7A?style=flat&amp;logo=openjdk&amp;logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring-626C7A?style=flat&amp;logo=spring&amp;logoColor=white" alt="Spring"> <img src="https://img.shields.io/badge/React-626C7A?style=flat&amp;logo=react&amp;logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Python-626C7A?style=flat&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL-626C7A?style=flat" alt="SQL"> <img src="https://img.shields.io/badge/Docker-626C7A?style=flat&amp;logo=docker&amp;logoColor=white" alt="Docker"></p>
+  <p><a href="https://github.com/CBY000724/coding-practice#readme"><img src="https://img.shields.io/badge/%EC%8B%A4%EC%8A%B5%20%EC%BD%94%EB%93%9C-30343B?style=flat&amp;logo=github&amp;logoColor=white" alt="실습 코드"></a> &nbsp; <a href="https://app.notion.com/p/42ae828671258084be93cca797f16783"><img src="https://img.shields.io/badge/Study%20Log-267A74?style=flat&amp;logo=notion&amp;logoColor=white" alt="Study Log"></a></p>
 </td>
 </tr>
 </table>
