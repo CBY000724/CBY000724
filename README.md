@@ -48,10 +48,6 @@
 </td>
 </tr>
 </table>
-
-<details>
-<summary>동네 빌림 실제 구동 화면</summary>
-
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/CBY000724/share-platform#readme"><img src="./assets/projects/share-main.png" alt="동네 빌림 메인 화면" width="100%"></a></td>
