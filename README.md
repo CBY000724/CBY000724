@@ -9,42 +9,51 @@
 
 ## Tech Stack
 
-<table>
-  <thead>
-    <tr>
-      <th align="left">분야</th>
-      <th align="left">프로젝트 적용 경험</th>
-      <th align="left">교육 실습</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Backend</b></td>
-      <td><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&amp;logo=springsecurity&amp;logoColor=white" alt="Spring Security"> <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square" alt="JPA"><br><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express-404040?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express"><br><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django"></td>
-      <td><img src="https://img.shields.io/badge/MyBatis-C7000B?style=flat-square" alt="MyBatis"> <img src="https://img.shields.io/badge/QueryDSL-2375BD?style=flat-square" alt="QueryDSL"><br><img src="https://img.shields.io/badge/REST%20API-526B80?style=flat-square" alt="REST API"></td>
-    </tr>
-    <tr>
-      <td><b>Frontend</b></td>
-      <td><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"><br><img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&amp;logo=thymeleaf&amp;logoColor=white" alt="Thymeleaf"> <img src="https://img.shields.io/badge/EJS-A91E50?style=flat-square" alt="EJS"> <img src="https://img.shields.io/badge/Django%20Templates-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django Templates"></td>
-      <td><img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React"><br><img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&amp;logo=reactquery&amp;logoColor=white" alt="TanStack Query"> <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand"></td>
-    </tr>
-    <tr>
-      <td><b>Database</b></td>
-      <td><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/H2-20518E?style=flat-square" alt="H2"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"></td>
-      <td><img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"><br>조인 · 집계 · 관계 모델링</td>
-    </tr>
-    <tr>
-      <td><b>DevOps / Collaboration</b></td>
-      <td><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker"><br><img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=black" alt="AWS EC2"> <img src="https://img.shields.io/badge/Render-181717?style=flat-square&amp;logo=render&amp;logoColor=white" alt="Render"></td>
-      <td><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"><br>CI/CD 기초</td>
-    </tr>
-    <tr>
-      <td><b>Mobile</b></td>
-      <td>—</td>
-      <td><img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter"></td>
-    </tr>
-  </tbody>
-</table>
+### 🖥️ Backend
+
+**프로젝트 적용**
+
+<img src="https://img.shields.io/badge/Java-B66B14?style=flat&amp;logo=openjdk&amp;logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring%20Boot-548B35?style=flat&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/Spring%20Security-548B35?style=flat&amp;logo=springsecurity&amp;logoColor=white" alt="Spring Security"> <img src="https://img.shields.io/badge/JPA-59666C?style=flat" alt="JPA"> <img src="https://img.shields.io/badge/Node.js-39823E?style=flat&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express-404040?style=flat&amp;logo=express&amp;logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Django-16513B?style=flat&amp;logo=django&amp;logoColor=white" alt="Django"> <img src="https://img.shields.io/badge/REST%20API-526B80?style=flat" alt="REST API">
+
+**교육 실습**
+
+<img src="https://img.shields.io/badge/MyBatis-626C7A?style=flat" alt="MyBatis"> <img src="https://img.shields.io/badge/QueryDSL-626C7A?style=flat" alt="QueryDSL">
+
+### 🎨 Frontend
+
+**프로젝트 적용**
+
+<img src="https://img.shields.io/badge/HTML5-C54A27?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-246DA0?style=flat&amp;logo=css&amp;logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-9A741A?style=flat&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/Thymeleaf-24683B?style=flat&amp;logo=thymeleaf&amp;logoColor=white" alt="Thymeleaf"> <img src="https://img.shields.io/badge/EJS-923D63?style=flat" alt="EJS"> <img src="https://img.shields.io/badge/Django%20Templates-16513B?style=flat&amp;logo=django&amp;logoColor=white" alt="Django Templates">
+
+**교육 실습**
+
+<img src="https://img.shields.io/badge/React-626C7A?style=flat&amp;logo=react&amp;logoColor=white" alt="React"> <img src="https://img.shields.io/badge/TanStack%20Query-626C7A?style=flat" alt="TanStack Query"> <img src="https://img.shields.io/badge/Zustand-626C7A?style=flat" alt="Zustand">
+
+### 🗄️ Database
+
+**프로젝트 적용**
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&amp;logo=mysql&amp;logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/H2-20518E?style=flat" alt="H2"> <img src="https://img.shields.io/badge/SQLite-17536C?style=flat&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/SQL-526B80?style=flat" alt="SQL">
+
+**교육 실습**
+
+<img src="https://img.shields.io/badge/JOIN%20%C2%B7%20%EC%A7%91%EA%B3%84%20%C2%B7%20%EA%B4%80%EA%B3%84%20%EB%AA%A8%EB%8D%B8%EB%A7%81-626C7A?style=flat" alt="JOIN · 집계 · 관계 모델링">
+
+### ☁️ DevOps & Collaboration
+
+**프로젝트 적용**
+
+<img src="https://img.shields.io/badge/Git-C44C35?style=flat&amp;logo=git&amp;logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-30343B?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/Docker-277CA8?style=flat&amp;logo=docker&amp;logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/AWS%20EC2-A86715?style=flat&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS EC2"> <img src="https://img.shields.io/badge/Render-47434E?style=flat&amp;logo=render&amp;logoColor=white" alt="Render">
+
+**교육 실습**
+
+<img src="https://img.shields.io/badge/GitHub%20Actions-626C7A?style=flat&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/CI%2FCD%20%EA%B8%B0%EC%B4%88-626C7A?style=flat" alt="CI/CD 기초">
+
+### 📱 Mobile
+
+**교육 실습**
+
+<img src="https://img.shields.io/badge/Dart-626C7A?style=flat&amp;logo=dart&amp;logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Flutter-626C7A?style=flat&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
 
 ## Projects & Practice
 
