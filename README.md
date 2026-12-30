@@ -19,7 +19,7 @@
 
 ## 대표 프로젝트
 
-### 동네 빌림 | 물품 공유·대여 서비스
+### [동네 빌림 | 물품 공유·대여 서비스](https://github.com/CBY000724/share-platform#readme)
 
 필요한 물품을 일정 기간 빌리고, 사용 빈도가 낮은 물품을 공유하는 웹 서비스입니다.  
 팀 전체가 회원 관리, 물품 등록·검색, 대여 신청·관리, 후기·찜·결제 기능을 나누어 구현했습니다.
@@ -47,6 +47,8 @@
 **배포 경험** · Render 배포, AWS EC2 Ubuntu 환경에서 Docker 수동 배포
 
 시연은 H2 메모리 DB를 사용해 앱 재시작 시 변경 데이터가 초기화됩니다. 데이터 영구 보관·HTTPS·자동 복구·CI/CD 자동 배포는 향후 개선 과제입니다.
+
+**[프로젝트 README 보기 →](https://github.com/CBY000724/share-platform#readme)**
 
 [프로젝트 코드](https://github.com/CBY000724/share-platform/tree/develop/project) · [회원 기능 코드](https://github.com/CBY000724/share-platform/tree/develop/project/src/main/java/com/example/project/member) · [AWS EC2 시연 사이트](http://3.107.160.117:8082) · [Render 시연 사이트](https://share-platform-q2z0.onrender.com)
 
