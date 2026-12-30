@@ -3,8 +3,8 @@
 <p align="center"><b>Java · Spring Boot Backend Developer</b></p>
 
 <p align="center">
-  <a href="https://app.notion.com/p/432e8286712581369567f42b06e31efe">Notion Portfolio</a> ·
-  <a href="https://github.com/CBY000724/coding-practice#readme">Coding Practice</a>
+  <a href="https://app.notion.com/p/432e8286712581369567f42b06e31efe"><img src="./assets/buttons/notion-portfolio.svg" alt="Notion Portfolio" width="146" height="34"></a> &nbsp;
+  <a href="https://github.com/CBY000724/coding-practice#readme"><img src="./assets/buttons/coding-practice.svg" alt="Coding Practice" width="145" height="34"></a>
 </p>
 
 ## Tech Stack
