@@ -27,16 +27,16 @@
   <tr>
     <td width="19%"><b>🗄️ Database</b></td>
     <td width="56%"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&amp;logo=mysql&amp;logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/H2-20518E?style=flat" alt="H2"> <img src="https://img.shields.io/badge/SQLite-17536C?style=flat&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/SQL-526B80?style=flat" alt="SQL"></td>
-    <td width="25%"><sub>JOIN · 집계 · 관계 모델링</sub></td>
+    <td width="25%"><img src="https://img.shields.io/badge/JOIN-626C7A?style=flat" alt="JOIN"> <img src="https://img.shields.io/badge/%EC%A7%91%EA%B3%84-626C7A?style=flat" alt="집계"> <img src="https://img.shields.io/badge/%EA%B4%80%EA%B3%84%20%EB%AA%A8%EB%8D%B8%EB%A7%81-626C7A?style=flat" alt="관계 모델링"></td>
   </tr>
   <tr>
     <td width="19%"><b>☁️ DevOps<br> &amp; Collaboration</b></td>
     <td width="56%"><img src="https://img.shields.io/badge/Git-C44C35?style=flat&amp;logo=git&amp;logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-30343B?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/Docker-277CA8?style=flat&amp;logo=docker&amp;logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/AWS%20EC2-A86715?style=flat&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS EC2"> <img src="https://img.shields.io/badge/Render-47434E?style=flat&amp;logo=render&amp;logoColor=white" alt="Render"></td>
-    <td width="25%"><img src="https://img.shields.io/badge/GitHub%20Actions-626C7A?style=flat&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"> <sub>CI/CD 기초</sub></td>
+    <td width="25%"><img src="https://img.shields.io/badge/GitHub%20Actions-626C7A?style=flat&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/CI%2FCD%20%EA%B8%B0%EC%B4%88-626C7A?style=flat" alt="CI/CD 기초"></td>
   </tr>
   <tr>
     <td width="19%"><b>📱 Mobile</b></td>
-    <td width="56%"><sub>미적용</sub></td>
+    <td width="56%">—</td>
     <td width="25%"><img src="https://img.shields.io/badge/Dart-626C7A?style=flat&amp;logo=dart&amp;logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Flutter-626C7A?style=flat&amp;logo=flutter&amp;logoColor=white" alt="Flutter"></td>
   </tr>
   </tbody>
