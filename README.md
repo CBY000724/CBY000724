@@ -19,6 +19,8 @@
 
 <img src="https://img.shields.io/badge/MyBatis-626C7A?style=flat" alt="MyBatis"> <img src="https://img.shields.io/badge/QueryDSL-626C7A?style=flat" alt="QueryDSL">
 
+---
+
 ### 🎨 Frontend
 
 **프로젝트 적용**
@@ -28,6 +30,8 @@
 **교육 실습**
 
 <img src="https://img.shields.io/badge/React-626C7A?style=flat&amp;logo=react&amp;logoColor=white" alt="React"> <img src="https://img.shields.io/badge/TanStack%20Query-626C7A?style=flat" alt="TanStack Query"> <img src="https://img.shields.io/badge/Zustand-626C7A?style=flat" alt="Zustand">
+
+---
 
 ### 🗄️ Database
 
@@ -39,6 +43,8 @@
 
 <img src="https://img.shields.io/badge/JOIN%20%C2%B7%20%EC%A7%91%EA%B3%84%20%C2%B7%20%EA%B4%80%EA%B3%84%20%EB%AA%A8%EB%8D%B8%EB%A7%81-626C7A?style=flat" alt="JOIN · 집계 · 관계 모델링">
 
+---
+
 ### ☁️ DevOps & Collaboration
 
 **프로젝트 적용**
@@ -48,6 +54,8 @@
 **교육 실습**
 
 <img src="https://img.shields.io/badge/GitHub%20Actions-626C7A?style=flat&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/CI%2FCD%20%EA%B8%B0%EC%B4%88-626C7A?style=flat" alt="CI/CD 기초">
+
+---
 
 ### 📱 Mobile
 
