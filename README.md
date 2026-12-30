@@ -13,6 +13,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/CBY000724/share-platform#readme"><img src="./assets/projects/share-cover.svg" alt="동네 빌림 프로젝트 대표 콘셉트 이미지" width="100%"></a>
 <h3><a href="https://github.com/CBY000724/share-platform#readme">동네 빌림 · 물품 공유 및 대여</a></h3>
 <p>2026.10.28 ~ 12.11 · 4인 팀장</p>
 <p>Java · Spring Boot · JPA · Spring Security · Thymeleaf · H2</p>
@@ -20,6 +21,7 @@
 <a href="https://share-platform-q2z0.onrender.com">시연 사이트</a> · <a href="https://app.notion.com/p/445e82867125815ab5c6dead4195ed9b">담당 기능 및 GIF</a>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/CBY000724/town_event_project3#readme"><img src="./assets/projects/town-cover.svg" alt="동네소식 프로젝트 대표 콘셉트 이미지" width="100%"></a>
 <h3><a href="https://github.com/CBY000724/town_event_project3#readme">동네소식 · 행사 홍보 SNS</a></h3>
 <p>2026.11.16 ~ 11.27 · 4인 팀장</p>
 <p>Node.js · Express · EJS · SQLite · JWT</p>
@@ -29,6 +31,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/CBY000724/account-management-project#readme"><img src="./assets/projects/account-cover.svg" alt="계정 정보 관리 대표 콘셉트 이미지" width="100%"></a>
 <h3><a href="https://github.com/CBY000724/account-management-project#readme">계정 정보 관리 · 개인 프로젝트</a></h3>
 <p>2026.09.21 ~ 09.23 · 1인 개발</p>
 <p>Python · Django · MySQL · HTML/CSS</p>
@@ -92,6 +95,6 @@
 - 동네 빌림의 H2 및 동네소식의 SQLite는 시연용 메모리 DB로 재시작 시 입력 데이터가 초기화됩니다.
 - 데이터 영속화, HTTPS 및 배포 자동화·복구 체계는 향후 개선 과제입니다.
 - PR #148은 파일 트리 일치 확인이며 기능 테스트는 별도 실행하지 않았습니다.
-- 실제 서비스 화면과 개인 담당 GIF는 각 README 및 Notion 상세 페이지에서 확인할 수 있습니다. 대표 콘셉트 이미지 및 GIF는 Notion 프로젝트 갤러리에서 확인할 수 있습니다.
+- 실제 서비스 화면과 개인 담당 GIF는 각 README 및 Notion 상세 페이지에서 확인할 수 있습니다. 대표 카드는 프로젝트를 설명하는 콘셉트 이미지이며, 실제 구동 화면 및 GIF는 각 README와 Notion 상세 페이지에서 확인할 수 있습니다.
 
 </details>
